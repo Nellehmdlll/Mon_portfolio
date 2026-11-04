@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Rahimata Sawadogo, développeuse fullstack, data et IA à Ouagadougou : sites web, logiciels de gestion, e-learning, solutions IA, design d'interfaces.">
+<meta name="description" content="Rahimata Sawadogo, développeuse fullstack, data et IA à Ouagadougou : sites web, logiciels de gestion, e-learning, solutions IA, design d'interfaces, formations.">
 <title>Rahimata Sawadogo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -216,6 +216,25 @@ nav.main a[aria-current="page"]{color:var(--signal);background:var(--signal-glow
 .qt .who span{font-size:.78rem;color:var(--muted)}
 @media (max-width:860px){.q-grid{grid-template-columns:1fr}}
 .svc-grid .svc:last-child:nth-child(odd){grid-column:1/-1}
+/* formations */
+.talk-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;margin-bottom:44px}
+.talk-stats div{padding:20px 22px;border-right:1px solid var(--line);display:grid;gap:4px;min-width:0}
+.talk-stats div:last-child{border-right:0}
+.talk-stats strong{font-family:var(--f-display);font-size:1.8rem;color:var(--signal);line-height:1.1;font-variant-numeric:tabular-nums}
+.talk-stats span{font-size:.88rem;color:var(--muted)}
+@media (max-width:700px){.talk-stats{grid-template-columns:1fr}.talk-stats div{border-right:0;border-bottom:1px solid var(--line)}.talk-stats div:last-child{border-bottom:0}}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.track{display:grid;gap:14px;min-width:0}
+.track>h3{display:flex;align-items:center;gap:10px;font-size:1.1rem;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.track>h3 i{font-style:normal;font-family:var(--f-mono);font-size:.7rem;color:var(--void);background:var(--signal);border-radius:6px;padding:2px 7px}
+.talk{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:6px;transition:border-color .2s}
+.talk:hover{border-color:var(--signal-dim)}
+.talk .when{font-family:var(--f-mono);font-size:.72rem;color:var(--signal)}
+.talk b{font-family:var(--f-display);font-weight:600;font-size:1.02rem;line-height:1.3}
+.talk p{font-size:.88rem;color:var(--muted)}
+.talk .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.talk.media{border-color:var(--signal-dim);background:linear-gradient(135deg,var(--signal-glow),transparent 60%),var(--panel)}
+@media (max-width:860px){.tracks{grid-template-columns:1fr}}
 .coord a{color:var(--ink);text-decoration:none;border-bottom:1px dashed var(--signal-dim)}
 .coord a:hover{color:var(--signal)}
 .copyable{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
@@ -300,6 +319,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <a href="#accueil" data-go="accueil"><span data-l="fr">Accueil</span><span data-l="en">Home</span></a>
       <a href="#services" data-go="services">Services</a>
       <a href="#projets" data-go="projets"><span data-l="fr">Réalisations</span><span data-l="en">Work</span></a>
+      <a href="#formations" data-go="formations"><span data-l="fr">Formations</span><span data-l="en">Speaking</span></a>
       <a href="#parcours" data-go="parcours"><span data-l="fr">Parcours</span><span data-l="en">Background</span></a>
       <a href="#contact" data-go="contact">Contact</a>
     </nav>
@@ -383,7 +403,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="wrap">
     <div class="page-head">
       <span class="eyebrow">Services</span>
-      <h2><span data-l="fr">Cinq façons de faire avancer votre projet.</span><span data-l="en">Five ways to move your project forward.</span></h2>
+      <h2><span data-l="fr">Six façons de faire avancer votre projet.</span><span data-l="en">Six ways to move your project forward.</span></h2>
       <p><span data-l="fr">Chaque mission part de votre réalité : connexion parfois instable, utilisateurs peu habitués aux outils numériques, besoin de résultats concrets. Je livre des solutions simples à utiliser et faciles à maintenir.</span><span data-l="en">Every project starts from your reality: unreliable connections, users new to digital tools, a need for concrete results. I deliver solutions that are simple to use and easy to maintain.</span></p>
     </div>
     <div class="svc-grid" id="svcFull"></div>
@@ -472,6 +492,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   </div>
 </section>
 
+<!-- FORMATIONS -->
+<section class="page" id="p-formations">
+  <div class="wrap">
+    <div class="page-head">
+      <span class="eyebrow"><span data-l="fr">Formations &amp; interventions</span><span data-l="en">Training &amp; speaking</span></span>
+      <h2><span data-l="fr">Rendre l'IA et le numérique accessibles à tous.</span><span data-l="en">Making AI and digital skills accessible to everyone.</span></h2>
+      <p><span data-l="fr">Formatrice et conférencière, j'interviens auprès d'étudiants, de professionnels, de militaires et même d'enfants, en présentiel comme en ligne. J'adapte chaque contenu à son public, avec des exemples concrets et des conseils applicables tout de suite.</span><span data-l="en">As a trainer and speaker, I work with students, professionals, military personnel and even children, in person and online. I tailor every session to its audience, with concrete examples and advice people can apply right away.</span></p>
+    </div>
+    <div class="talk-stats">
+      <div><strong>10+</strong><span><span data-l="fr">formations et sensibilisations en 2026</span><span data-l="en">training and awareness sessions in 2026</span></span></div>
+      <div><strong>~200</strong><span><span data-l="fr">élèves sensibilisés en une journée avec Orange Burkina</span><span data-l="en">pupils reached in one day with Orange Burkina</span></span></div>
+      <div><strong>4 publics</strong><span><span data-l="fr">enfants, étudiants, professionnels et forces de défense</span><span data-l="en">children, students, professionals and defence forces</span></span></div>
+    </div>
+    <div class="tracks">
+      <div class="track">
+        <h3><i>AI</i><span data-l="fr">IA, programmation &amp; carrières tech</span><span data-l="en">AI, programming &amp; tech careers</span></h3>
+        <div class="talk"><span class="when">2025 · <span data-l="fr">en ligne</span><span data-l="en">online</span></span><b><span data-l="fr">Formation Python sur 30 jours</span><span data-l="en">30-day Python training</span></b><p><span data-l="fr">BurkinaNLP · 50 participants · séances chaque soir à 19 h, équipe de formateurs, création des contenus pédagogiques.</span><span data-l="en">BurkinaNLP · 50 participants · evening sessions at 7 pm, team of trainers, course content created in-house.</span></p></div>
+        <div class="talk"><span class="when">10.10.2026 · webinaire</span><b><span data-l="fr">Étudier l'informatique à l'ère de l'IA</span><span data-l="en">Studying computer science in the AI era</span></b><p>Women in Tech · <span data-l="fr">quelles compétences pour réussir demain ?</span><span data-l="en">which skills will matter tomorrow?</span></p></div>
+        <div class="talk"><span class="when">28.06.2026 · <span data-l="fr">en ligne</span><span data-l="en">online</span></span><b><span data-l="fr">Maîtriser le Prompt Engineering</span><span data-l="en">Mastering prompt engineering</span></b><p><span data-l="fr">AEEMB · élèves et étudiants · structurer un prompt, techniques avancées (few-shot, chain of thought), cas pratiques.</span><span data-l="en">AEEMB · pupils and students · prompt structure, advanced techniques (few-shot, chain of thought), hands-on cases.</span></p></div>
+        <div class="talk"><span class="when">28.06.2026 · webinaire</span><b><span data-l="fr">Introduction au NLP et à BurkinaNLP</span><span data-l="en">Introduction to NLP and BurkinaNLP</span></b><p><span data-l="fr">BurkinaNLP, avec OpenTech et Zindi · pourquoi le NLP pour les langues africaines.</span><span data-l="en">BurkinaNLP, with OpenTech and Zindi · why NLP matters for African languages.</span></p></div>
+        <div class="talk"><span class="when">2026 · <span data-l="fr">en ligne · 2 h</span><span data-l="en">online · 2 h</span></span><b><span data-l="fr">Déconstruire les contenus IA</span><span data-l="en">Deconstructing AI content</span></b><p><span data-l="fr">Women Techmakers · tout public · repérer, questionner et vérifier images, vidéos et informations générées par l'IA.</span><span data-l="en">Women Techmakers · general public · spot, question and verify AI-generated images, videos and information.</span></p></div>
+        <div class="talk"><span class="when">28.02.2026</span><b><span data-l="fr">Création de contenu assistée par l'IA</span><span data-l="en">AI-assisted content creation</span></b><p>Women Techmakers Ouagadougou</p></div>
+      </div>
+      <div class="track">
+        <h3><i>CIL</i><span data-l="fr">Protection des données &amp; usage responsable</span><span data-l="en">Data protection &amp; responsible use</span></h3>
+        <div class="talk"><span class="when">09.2026 · <span data-l="fr">présentiel</span><span data-l="en">in person</span></span><b><span data-l="fr">Les TIC et la protection des données à caractère personnel</span><span data-l="en">ICT and personal data protection</span></b><p><span data-l="fr">CIL, campagne nationale au profit des Forces armées nationales · FDS et VDP de Fada N'Gourma (50 militaires) et de Koupéla · identité numérique, risques liés aux photos, hameçonnage, deepfakes, sécurisation des téléphones.</span><span data-l="en">CIL national campaign for the armed forces · defence and security forces in Fada N'Gourma (50 soldiers) and Koupéla · digital identity, photo risks, phishing, deepfakes, phone security.</span></p></div>
+        <div class="talk"><span class="when">08.10.2026 · Orange Digital Center</span><b><span data-l="fr">Réseaux sociaux et usage sain du numérique</span><span data-l="en">Social media and healthy digital habits</span></b><p><span data-l="fr">Orange Burkina, For Good Connections (2e édition) · environ 200 élèves de plusieurs écoles · sensibilisation à la sécurité numérique et jeux.</span><span data-l="en">Orange Burkina, For Good Connections (2nd edition) · around 200 pupils from several schools · digital safety awareness and games.</span></p></div>
+        <div class="talk"><span class="when">05.2026</span><b><span data-l="fr">Bonnes pratiques pour une utilisation responsable des plateformes numériques</span><span data-l="en">Good practices for responsible use of digital platforms</span></b><p><span data-l="fr">Étudiants de l'UTM · version adaptée pour les enfants de 3 à 7 ans des employés de la CIL.</span><span data-l="en">UTM students · adapted version for 3 to 7 year-old children of CIL staff.</span></p></div>
+        <div class="talk"><span class="when">05.2026</span><b><span data-l="fr">L'éducation de l'enfant musulman à l'ère du numérique</span><span data-l="en">Raising Muslim children in the digital age</span></b><p>CERFI Kombissiri</p></div>
+        <div class="talk"><span class="when">02.2026</span><b><span data-l="fr">Les plateformes numériques et la protection des données à caractère personnel</span><span data-l="en">Digital platforms and personal data protection</span></b><p><span data-l="fr">Étudiants de l'IBAM</span><span data-l="en">IBAM students</span></p></div>
+        <div class="talk media"><span class="when">2026 · <span data-l="fr">télévision</span><span data-l="en">television</span></span><b><span data-l="fr">« Jeunesse, réseaux sociaux et identité musulmane »</span><span data-l="en">"Youth, social media and Muslim identity"</span></b><p><span data-l="fr">Invitée de l'émission « Foi de croyant », RTB.</span><span data-l="en">Guest on the RTB programme "Foi de croyant".</span></p></div>
+      </div>
+    </div>
+    <div class="ctas" style="margin-top:40px"><a class="btn primary" href="#contact" data-go="contact"><span data-l="fr">Organiser une formation</span><span data-l="en">Book a training session</span> →</a></div>
+  </div>
+</section>
+
 <!-- PARCOURS -->
 <section class="page" id="p-parcours">
   <div class="wrap">
@@ -538,10 +595,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="field"><label for="bMsg"><span data-l="fr">Quelques mots sur le projet</span><span data-l="en">A few words about the project</span></label><textarea id="bMsg" rows="3"></textarea></div>
         <div class="field"><span class="lbl"><span data-l="fr">Votre message prêt à envoyer</span><span data-l="en">Your ready-to-send message</span></span>
           <div class="out" id="out" aria-live="polite"></div>
-          <div class="out-actions"><button type="submit" class="btn primary"><span data-l="fr">Copier le message</span><span data-l="en">Copy message</span></button><a class="btn ghost" id="sendMail" href="mailto:sdgrahima@gmail.com"><span data-l="fr">Envoyer par e-mail</span><span data-l="en">Send by e-mail</span></a><span class="toast" id="toast"></span></div></div>
+          <div class="out-actions"><button type="submit" class="btn primary"><span data-l="fr">Copier le message</span><span data-l="en">Copy message</span></button><a class="btn ghost" id="sendMail" href="mailto:4rimalg@gmail.com"><span data-l="fr">Envoyer par e-mail</span><span data-l="en">Send by e-mail</span></a><span class="toast" id="toast"></span></div></div>
       </form>
       <div class="coords">
-        <div class="coord"><span>e-mail</span><span class="copyable"><a href="mailto:sdgrahima@gmail.com" id="mailLink">sdgrahima@gmail.com</a><button type="button" data-copy="sdgrahima@gmail.com"><span data-l="fr">copier</span><span data-l="en">copy</span></button></span></div>
+        <div class="coord"><span>e-mail</span><span class="copyable"><a href="mailto:4rimalg@gmail.com" id="mailLink">4rimalg@gmail.com</a><button type="button" data-copy="4rimalg@gmail.com"><span data-l="fr">copier</span><span data-l="en">copy</span></button></span></div>
         <div class="coord"><span>WhatsApp</span><a href="https://wa.me/qr/7Q3KUWS25YGXN1" target="_blank" rel="noopener"><span data-l="fr">Écrire sur WhatsApp ↗</span><span data-l="en">Message on WhatsApp ↗</span></a></div>
         <div class="coord"><span><span data-l="fr">téléphone</span><span data-l="en">phone</span></span><span class="copyable"><span>+226 61 27 11 87 · +226 77 95 20 24</span></span></div>
         <div class="coord"><span>LinkedIn</span><a href="https://www.linkedin.com/in/rahimah-%E2%9C%A8-sawadogo-82b938204/" target="_blank" rel="noopener">Rahimah Sawadogo ↗</a></div>
@@ -576,7 +633,8 @@ const SVC=[
  {code:'02 / app',fr:['Logiciels de gestion sur mesure','Stock, ressources humaines, patients, dossiers : un outil adapté à vos procédures, avec tableaux de bord et droits d\'accès.','hôpitaux, cliniques, administrations, entreprises'],en:['Custom management software','Stock, HR, patients, records: a tool shaped around your procedures, with dashboards and access control.','hospitals, clinics, public bodies, companies'],tags:['Django','Angular','PostgreSQL']},
  {code:'03 / learn',fr:['Plateformes e-learning','Catalogue de cours, suivi des apprenants et contenus disponibles hors ligne pour les zones à faible connexion.','écoles, centres de formation, formateurs'],en:['E-learning platforms','Course catalogue, learner tracking and offline content for low-connectivity areas.','schools, training centres, trainers'],tags:['PWA','Hors ligne','Mobile']},
  {code:'04 / ai',fr:['Solutions IA & données','Chatbots qui répondent à partir de vos documents, analyse de données, automatisation et traitement des langues locales.','organisations qui veulent exploiter leurs données'],en:['AI & data solutions','Chatbots that answer from your own documents, data analysis, automation and local-language processing.','organisations ready to use their data'],tags:['RAG','LLM','NLP','Python']},
- {code:'05 / ui',fr:['Design d\'interfaces (UI/UX)','Maquettes, prototypes et composants réutilisables sous Figma ou Adobe XD, pour valider votre produit avant de le développer.','startups, agences, porteurs de projets'],en:['Interface design (UI/UX)','Mock-ups, prototypes and reusable components in Figma or Adobe XD, to validate your product before building it.','startups, agencies, project founders'],tags:['Figma','Adobe XD','UX']}
+ {code:'05 / ui',fr:['Design d\'interfaces (UI/UX)','Maquettes, prototypes et composants réutilisables sous Figma ou Adobe XD, pour valider votre produit avant de le développer.','startups, agences, porteurs de projets'],en:['Interface design (UI/UX)','Mock-ups, prototypes and reusable components in Figma or Adobe XD, to validate your product before building it.','startups, agencies, project founders'],tags:['Figma','Adobe XD','UX']},
+ {code:'06 / train',fr:['Formations & sensibilisation numérique','Ateliers sur l\'IA, le prompt engineering, Python, la protection des données et l\'usage responsable des réseaux sociaux, en présentiel ou en ligne, adaptés à chaque public.','institutions, entreprises, écoles, associations'],en:['Training & digital awareness','Workshops on AI, prompt engineering, Python, data protection and responsible social media use, in person or online, tailored to each audience.','public bodies, companies, schools, associations'],tags:['IA','Prompt','Python','Données personnelles']}
 ];
 function renderSvc(){
  const html=(full)=>SVC.map(s=>{const d=s[lang];return `<article class="svc"><span class="code">${s.code}</span><h3>${d[0]}</h3><p>${d[1]}</p>${full?`<ul>${s.tags.map(t=>`<li>${t==='Multilingue'&&lang==='en'?'Multilingual':t==='Hors ligne'&&lang==='en'?'Offline':t}</li>`).join('')}</ul><p class="for"><b>${T('Pour','For')} :</b> ${d[2]}</p>`:''}</article>`}).join('');
@@ -585,7 +643,7 @@ function renderSvc(){
 }
 
 /* ---------- routing ---------- */
-const PAGES=['accueil','services','projets','parcours','contact'];
+const PAGES=['accueil','services','projets','formations','parcours','contact'];
 function go(p,push){
  if(!PAGES.includes(p))p='accueil';
  PAGES.forEach(x=>document.getElementById('p-'+x).classList.toggle('on',x===p));
@@ -642,7 +700,7 @@ function typeLoop(reset){
 })();
 
 /* ---------- brief builder ---------- */
-const NEED=[['site',['Site web','Website']],['app',['Logiciel de gestion','Management software']],['learn',['Plateforme e-learning','E-learning platform']],['ai',['Solution IA / données','AI / data solution']],['other',['Autre','Other']]];
+const NEED=[['site',['Site web','Website']],['app',['Logiciel de gestion','Management software']],['learn',['Plateforme e-learning','E-learning platform']],['ai',['Solution IA / données','AI / data solution']],['train',['Formation / sensibilisation','Training / awareness session']],['other',['Autre','Other']]];
 const TIME=[['1m',['Moins d\'un mois','Under a month']],['3m',['1 à 3 mois','1 to 3 months']],['flex',['Flexible','Flexible']]];
 let sel={need:'site',time:'flex'};
 function opts(id,list,key){document.getElementById(id).innerHTML=list.map(([v,l])=>`<input type="radio" name="${key}" id="${key}-${v}" value="${v}" ${sel[key]===v?'checked':''}><label for="${key}-${v}">${l[lang==='fr'?0:1]}</label>`).join('')}
@@ -710,7 +768,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if
 const KB=[
  {k:['bonjour','salut','hello','hi','bonsoir','hey'],fr:'Bonjour ! Je réponds aux questions sur le travail de Rahimata : services, projets, technologies, délais. Que voulez-vous savoir ?',en:'Hello! I answer questions about Rahimata\'s work: services, projects, technologies, timelines. What would you like to know?'},
  {k:['qui','who','présente','about','rahimata','elle'],fr:'Rahimata Sawadogo est développeuse fullstack et étudiante en Master 2 Fouille de Données & IA à Ouagadougou. Consultante IT depuis 2023, elle a notamment conçu un logiciel de stock de santé utilisé par 6 hôpitaux.',en:'Rahimata Sawadogo is a fullstack developer and Master\'s student in Data Mining & AI in Ouagadougou. An IT consultant since 2023, she built health-stock software now used by 6 hospitals.'},
- {k:['service','offre','faire','propos','what do','offer','help'],fr:'Cinq services : sites web, logiciels de gestion sur mesure, plateformes e-learning, solutions IA & données et design d\'interfaces (UI/UX). <a href="#services" data-go="services">Voir le détail</a>.',en:'Five services: websites, custom management software, e-learning platforms, AI & data solutions and interface design (UI/UX). <a href="#services" data-go="services">See details</a>.'},
+ {k:['service','offre','faire','propos','what do','offer','help'],fr:'Six services : sites web, logiciels de gestion sur mesure, plateformes e-learning, solutions IA & données, design d\'interfaces (UI/UX) et formations. <a href="#services" data-go="services">Voir le détail</a>.',en:'Six services: websites, custom management software, e-learning platforms, AI & data solutions, interface design (UI/UX) and training. <a href="#services" data-go="services">See details</a>.'},
  {k:['prix','tarif','coût','cout','combien','budget','price','cost','how much','rate'],fr:'Chaque projet est chiffré sur devis selon son ampleur. Décrivez votre besoin dans la <a href="#contact" data-go="contact">page Contact</a> et vous recevrez une proposition adaptée à votre budget.',en:'Each project is quoted based on its scope. Describe your need on the <a href="#contact" data-go="contact">Contact page</a> and you\'ll get a proposal that fits your budget.'},
  {k:['délai','delai','temps','combien de temps','quand','time','long','deadline','when'],fr:'Un site vitrine prend généralement quelques semaines ; un logiciel de gestion ou une plateforme demande un à plusieurs mois selon les fonctionnalités. Les livraisons se font par étapes pour que vous validiez au fur et à mesure.',en:'A showcase site usually takes a few weeks; management software or a platform takes one to several months depending on features. Work is delivered in stages so you can approve as we go.'},
  {k:['projet','réalisation','realisation','portfolio','work','project','exemple','example'],fr:'Quelques réalisations : Bamba Academy (plateforme éducative avec cours hors ligne), María Roots Trading (site trilingue), un logiciel de stock de santé (6 hôpitaux) et des systèmes de gestion intégrés pour l\'administration. <a href="#projets" data-go="projets">Voir les projets</a>.',en:'Some projects: Bamba Academy (learning platform with offline courses), María Roots Trading (trilingual website), health-stock software (6 hospitals) and integrated management systems for public bodies. <a href="#projets" data-go="projets">See projects</a>.'},
@@ -725,6 +783,7 @@ const KB=[
  {k:['medium','article','blog','écrit','ecrit','ecris','rédige','write','writing','articles'],fr:'Oui, Rahimata publie de temps en temps des articles sur Medium sur l\'IA et la tech vues depuis le contexte africain. <a href="https://medium.com/@sdgrahima" target="_blank" rel="noopener">Lire ses articles</a>.',en:'Yes, Rahimata occasionally publishes Medium articles on AI and tech from an African perspective. <a href="https://medium.com/@sdgrahima" target="_blank" rel="noopener">Read her articles</a>.'},
  {k:['design','ui','ux','figma','maquette','mockup','interface','graphique','visuel'],fr:'Rahimata conçoit aussi des interfaces : maquettes et prototypes sous Figma ou Adobe XD, dashboards et visuels. <a href="#projets" data-go="projets">Voir la galerie</a>.',en:'Rahimata also designs interfaces: Figma or Adobe XD mock-ups and prototypes, dashboards and visuals. <a href="#projets" data-go="projets">See the gallery</a>.'},
  {k:['avis','témoignage','temoignage','référence','reference','recommandation','review','testimonial'],fr:'La fondatrice de María Roots Trading (Espagne) et des managers de Forever Living Products, Smart Touch Group et Sira Labs saluent son approche innovante et son état d\'esprit. <a href="#accueil" data-go="accueil">Lire les témoignages</a>.',en:'The founder of María Roots Trading (Spain) and managers from Forever Living Products, Smart Touch Group and Sira Labs praise her innovative approach and mindset. <a href="#accueil" data-go="accueil">Read testimonials</a>.'},
+ {k:['formation','former','formatrice','sensibilisation','atelier','conférence','conference','webinaire','webinar','intervention','training','trainer','workshop','talk','speaker'],fr:'Rahimata anime des formations et sensibilisations : IA et prompt engineering, Python (30 jours avec BurkinaNLP), protection des données personnelles pour les Forces de défense et de sécurité et des universités, sécurité numérique pour environ 200 élèves avec Orange Burkina… <a href="#formations" data-go="formations">Voir ses interventions</a>.',en:'Rahimata runs training and awareness sessions: AI and prompt engineering, Python (30 days with BurkinaNLP), personal data protection for defence and security forces and universities, digital safety for around 200 pupils with Orange Burkina… <a href="#formations" data-go="formations">See her talks</a>.'},
  {k:['merci','thanks','thank'],fr:'Avec plaisir ! N\'hésitez pas si vous avez d\'autres questions.',en:'You\'re welcome! Feel free to ask anything else.'}
 ];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
