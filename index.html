@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Rahimata Sawadogo, développeuse fullstack, data et IA à Ouagadougou : sites web, logiciels de gestion, e-learning, solutions IA, design d'interfaces, formations.">
+<meta name="description" content="Rahimata Sawadogo, développeuse fullstack et ingénieure IA à Ouagadougou : IA générative, NLP, logiciels de gestion, e-learning, formations.">
 <title>Rahimata Sawadogo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-body{margin:0}img{max-width:100%}[hidden]{display:none!important}
+body{margin:0}img{max-width:100%}
 
 /* Layout: sticky console bar, routed "pages" (accueil/services/projets/parcours/contact), live node-graph canvas behind the hero, floating chatbot. Single dark theme by choice (brand: black, signal green, white). */
 :root{
@@ -183,6 +183,17 @@ nav.main a[aria-current="page"]{color:var(--signal);background:var(--signal-glow
 .play .pi{width:30px;height:30px;border-radius:50%;background:var(--signal);color:var(--void);display:grid;place-items:center;font-size:.8rem}
 .play.ready{cursor:pointer}.play.ready:hover{box-shadow:0 0 0 5px var(--signal-glow)}
 .shot video{width:100%;max-width:520px;border-radius:12px;border:1px solid var(--line);background:#000;display:block}
+/* ai projects */
+.ai{display:grid;gap:22px;margin-bottom:72px}
+.ai-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.aic{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:grid;gap:12px;align-content:start;transition:border-color .25s,transform .25s;min-width:0}
+.aic:hover{border-color:var(--signal-dim);transform:translateY(-3px)}
+.aic.lead{grid-column:1/-1;background:radial-gradient(circle at 85% 0%,rgba(62,232,107,.12),transparent 55%),var(--panel)}
+.aic p{color:var(--muted);font-size:.95rem}
+.aic .chips{gap:6px}
+.aic .lk{font-family:var(--f-mono);font-size:.78rem;color:var(--signal);text-decoration:none;border-bottom:1px dashed var(--signal-dim);justify-self:start;word-break:break-all}
+.aic .conf{font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
+@media (max-width:960px){.ai-grid{grid-template-columns:1fr}.aic.lead{grid-column:auto}}
 /* gallery */
 .gal{margin-top:72px;display:grid;gap:22px}
 .gal-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
@@ -343,8 +354,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
             <span data-l="en">Software <em>built for real-world use</em>, and data that works for you.</span>
           </h1>
           <p class="lede">
-            <span data-l="fr">Je suis Rahimata Sawadogo, développeuse fullstack et étudiante en Master Fouille de Données &amp; IA à Ouagadougou. Je conçois des sites, des logiciels de gestion et des solutions IA pour les entreprises, les structures de santé et les organisations d'Afrique de l'Ouest.</span>
-            <span data-l="en">I'm Rahimata Sawadogo, a fullstack developer and Master's student in Data Mining &amp; AI based in Ouagadougou. I build websites, management software and AI solutions for businesses, health facilities and organisations across West Africa.</span>
+            <span data-l="fr">Je suis Rahimata Sawadogo, développeuse fullstack et ingénieure IA (IA générative, NLP), en Master 2 Fouille de Données &amp; IA à Ouagadougou. Je conçois des sites, des logiciels de gestion et des solutions IA pour les entreprises, les structures de santé et les organisations d'Afrique de l'Ouest.</span>
+            <span data-l="en">I'm Rahimata Sawadogo, a fullstack developer and AI engineer (generative AI, NLP), finishing a Master's in Data Mining &amp; AI in Ouagadougou. I build websites, management software and AI solutions for businesses, health facilities and organisations across West Africa.</span>
           </p>
           <div class="ctas">
             <a class="btn primary" href="#contact" data-go="contact"><span data-l="fr">Démarrer un projet</span><span data-l="en">Start a project</span> →</a>
@@ -426,8 +437,38 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <div class="page-head">
       <span class="eyebrow"><span data-l="fr">Réalisations</span><span data-l="en">Selected work</span></span>
       <h2><span data-l="fr">Des projets en production, utilisés au quotidien.</span><span data-l="en">Projects in production, used every day.</span></h2>
-      <p><span data-l="fr">Plateformes éducatives, sites d'entreprise, logiciels de gestion pour la santé et l'administration.</span><span data-l="en">Learning platforms, company websites, management software for health and public administration.</span></p>
+      <p><span data-l="fr">Projets d'IA générative, plateformes éducatives, sites d'entreprise, logiciels de gestion pour la santé et l'administration.</span><span data-l="en">Generative AI projects, learning platforms, company websites, management software for health and public administration.</span></p>
     </div>
+    <div class="ai">
+      <div style="display:grid;gap:10px">
+        <span class="eyebrow"><span data-l="fr">Projets IA</span><span data-l="en">AI projects</span></span>
+        <h2 style="font-size:clamp(1.6rem,3.2vw,2.2rem)"><span data-l="fr">IA générative et NLP, appliqués au contexte burkinabè.</span><span data-l="en">Generative AI and NLP, applied to the Burkinabè context.</span></h2>
+      </div>
+      <div class="ai-grid">
+        <article class="aic lead">
+          <div class="meta" style="display:flex;gap:8px;flex-wrap:wrap"><span class="status live"><span data-l="fr">En cours</span><span data-l="en">In progress</span></span><span class="chip">RAG · LLM</span></div>
+          <h3><span data-l="fr">Assistant nutritionnel IA pour le Burkina Faso</span><span data-l="en">AI nutrition assistant for Burkina Faso</span></h3>
+          <p><span data-l="fr">Assistant RAG appuyé sur la table de composition des aliments FAO/INFOODS WAFCT 2019 : pipeline de données en architecture médaillon, recherche sémantique par embeddings multilingues, agent LLM auto-hébergé avec appels de fonctions et garde-fous codés (questions médicales, anti-hallucination), interface de chat.</span><span data-l="en">RAG assistant built on the FAO/INFOODS WAFCT 2019 food composition table: medallion data pipeline, semantic search with multilingual embeddings, self-hosted LLM agent with function calling and coded guardrails (medical questions, anti-hallucination), chat interface.</span></p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">PostgreSQL + pgvector</span><span class="chip">multilingual-e5</span><span class="chip">Ollama · Llama 3.1</span><span class="chip">Streamlit</span></div>
+          <a class="lk" href="https://github.com/Nellehmdlll/nutrition-kb" target="_blank" rel="noopener">github.com/Nellehmdlll/nutrition-kb ↗</a>
+        </article>
+        <article class="aic">
+          <div class="meta" style="display:flex;gap:8px;flex-wrap:wrap"><span class="status live"><span data-l="fr">En cours</span><span data-l="en">In progress</span></span><span class="chip">NLP</span></div>
+          <h3><span data-l="fr">Détection de plagiat · CITADEL</span><span data-l="en">Plagiarism detection · CITADEL</span></h3>
+          <p><span data-l="fr">Projet de recherche pour les universités burkinabè au centre d'excellence en IA CITADEL : similarité sémantique entre mémoires, découpage selon la structure des documents, distinction entre plagiat et réutilisation légitime.</span><span data-l="en">Research project for Burkinabè universities at the CITADEL AI centre of excellence: semantic similarity between theses, structure-aware chunking, telling plagiarism apart from legitimate reuse.</span></p>
+          <div class="chips"><span class="chip">CamemBERT</span><span class="chip">Embeddings</span></div>
+          <a class="lk" href="https://github.com/Nellehmdlll/plagiat_detection" target="_blank" rel="noopener">github.com/Nellehmdlll/plagiat_detection ↗</a>
+        </article>
+        <article class="aic">
+          <div class="meta" style="display:flex;gap:8px;flex-wrap:wrap"><span class="status prod"><span data-l="fr">Intégré</span><span data-l="en">Deployed</span></span><span class="chip">RAG</span></div>
+          <h3><span data-l="fr">Chatbot RAG · Bamba Academy</span><span data-l="en">RAG chatbot · Bamba Academy</span></h3>
+          <p><span data-l="fr">Assistant conversationnel intégré à la plateforme e-learning, qui répond à partir du contenu des cours, modules et chapitres.</span><span data-l="en">Conversational assistant built into the e-learning platform, answering from course, module and chapter content.</span></p>
+          <div class="chips"><span class="chip">LangChain</span><span class="chip">Groq</span><span class="chip">ChromaDB</span></div>
+          <span class="conf"><span data-l="fr">Projet client · code confidentiel</span><span data-l="en">Client project · confidential code</span></span>
+        </article>
+      </div>
+    </div>
+    <div style="display:grid;gap:10px;margin-bottom:24px"><span class="eyebrow"><span data-l="fr">Logiciels &amp; sites</span><span data-l="en">Software &amp; websites</span></span></div>
     <div class="proj-list">
 
       <article class="proj">
@@ -473,7 +514,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="info">
           <div class="meta"><span class="status team"><span data-l="fr">Projet d'équipe</span><span data-l="en">Team project</span></span><span class="chip"><span data-l="fr">Administration</span><span data-l="en">Public sector</span></span></div>
           <h3><span data-l="fr">Systèmes de gestion intégrés (SGI)</span><span data-l="en">Integrated management systems (SGI)</span></h3>
-          <p><span data-l="fr">Au sein de la Société d'Expertise Technique et de Biométrie : développement de la plateforme de gestion intégrée de la Grande Chancellerie des Ordres Burkinabè, et participation aux modules SGI-RH et SGI-STOCK.</span><span data-l="en">At Société d'Expertise Technique et de Biométrie: development of the integrated management platform for the Grande Chancellerie des Ordres Burkinabè, plus work on the SGI-HR and SGI-STOCK modules.</span></p>
+          <p><span data-l="fr">Au sein de la SENB : développement de la plateforme de gestion intégrée de la Grande Chancellerie des Ordres Burkinabè, et participation aux modules SGI-RH et SGI-STOCK.</span><span data-l="en">At SENB: development of the integrated management platform for the Grande Chancellerie des Ordres Burkinabè, plus work on the SGI-HR and SGI-STOCK modules.</span></p>
           <dl><dt><span data-l="fr">période</span><span data-l="en">period</span></dt><dd>2024 – 2025</dd><dt>stack</dt><dd>Python · Django · Angular · PostgreSQL</dd></dl>
         </div>
       </article>
@@ -538,17 +579,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </div>
     <div class="cv">
       <div class="timeline">
-        <div class="tl now"><span class="when">2025 —</span><h3><span data-l="fr">Développeuse de logiciels</span><span data-l="en">Software developer</span></h3><span class="org">Commission de l'Informatique et des Libertés (CIL)</span><p><span data-l="fr">Participation aux projets de développement de logiciels.</span><span data-l="en">Contributing to software development projects.</span></p></div>
+        <div class="tl now"><span class="when">2025 —</span><h3><span data-l="fr">Ingénieure des travaux informatiques, spécialisée IA &amp; fouille de données</span><span data-l="en">IT engineer, specialised in AI &amp; data mining</span></h3><span class="org">Commission de l'Informatique et des Libertés (CIL)</span><p><span data-l="fr">Participation aux projets de développement de logiciels.</span><span data-l="en">Contributing to software development projects.</span></p></div>
         <div class="tl now"><span class="when">2024 —</span><h3><span data-l="fr">Master 2 Fouille de Données &amp; Intelligence Artificielle</span><span data-l="en">MSc Data Mining &amp; Artificial Intelligence</span></h3><span class="org">Université Virtuelle du Burkina Faso</span><p>RAG, LLM, NLP, Machine &amp; Deep Learning.</p></div>
         <div class="tl now"><span class="when">2023 —</span><h3><span data-l="fr">Consultante IT</span><span data-l="en">IT consultant</span></h3><span class="org"><span data-l="fr">Entreprises et particuliers</span><span data-l="en">Companies and individuals</span></span><p><span data-l="fr">Sites web, logiciels de stock de santé (6 hôpitaux) et de gestion de laboratoire, plateforme Bamba Academy.</span><span data-l="en">Websites, health stock software (6 hospitals) and laboratory management software, Bamba Academy platform.</span></p></div>
-        <div class="tl"><span class="when">2024 – 2025</span><h3><span data-l="fr">Développeuse de logiciels</span><span data-l="en">Software developer</span></h3><span class="org">Société d'Expertise Technique et de Biométrie</span><p><span data-l="fr">SGI-RH, SGI-STOCK, plateforme de la Grande Chancellerie des Ordres Burkinabè.</span><span data-l="en">SGI-HR, SGI-STOCK, Grande Chancellerie des Ordres Burkinabè platform.</span></p></div>
+        <div class="tl"><span class="when">2024 – 2025</span><h3><span data-l="fr">Développeuse de logiciels</span><span data-l="en">Software developer</span></h3><span class="org">SENB</span><p><span data-l="fr">SGI-RH, SGI-STOCK, plateforme de la Grande Chancellerie des Ordres Burkinabè.</span><span data-l="en">SGI-HR, SGI-STOCK, Grande Chancellerie des Ordres Burkinabè platform.</span></p></div>
         <div class="tl"><span class="when">2023</span><h3><span data-l="fr">Assistante UI Design</span><span data-l="en">UI Design assistant</span></h3><span class="org">Sira Labs</span><p><span data-l="fr">Accompagnement des participants à l'Orange Summer Challenge, suivi de projets et formation au design d'interfaces.</span><span data-l="en">Coached Orange Summer Challenge participants, followed up on projects and taught interface design.</span></p></div>
         <div class="tl"><span class="when">2023</span><h3><span data-l="fr">Développeuse web</span><span data-l="en">Web developer</span></h3><span class="org">Smart Touch Group</span><p><span data-l="fr">Site web de l'entreprise sous WordPress.</span><span data-l="en">Company website on WordPress.</span></p></div>
         <div class="tl"><span class="when">2020 – 2023</span><h3><span data-l="fr">Licence en Ingénierie Informatique (MIAGE)</span><span data-l="en">BSc Computer Engineering (MIAGE)</span></h3><span class="org">Institut Burkinabè des Arts et Métiers (IBAM)</span></div>
         <div class="tl"><span class="when">2022</span><h3><span data-l="fr">Formation développeur fullstack</span><span data-l="en">Fullstack developer bootcamp</span></h3><span class="org">Orange Digital Center</span></div>
       </div>
       <div class="side-col">
-        <div class="block"><h3>Stack</h3><div class="chips"><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">Django</span><span class="chip">Angular</span><span class="chip">HTML · CSS · JS</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Git · GitHub</span><span class="chip">Google Cloud</span><span class="chip">Colab · Jupyter</span><span class="chip">RAG · LLM · NLP</span><span class="chip">Figma</span><span class="chip">Adobe XD</span></div></div>
+        <div class="block"><h3>Stack</h3><div class="chips"><span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">Django</span><span class="chip">Angular</span><span class="chip">HTML · CSS · JS</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Git · GitHub</span><span class="chip">Google Cloud</span><span class="chip">Colab · Jupyter</span><span class="chip">LangChain</span><span class="chip">ChromaDB</span><span class="chip">pgvector</span><span class="chip">Ollama</span><span class="chip">RAG · LLM · NLP</span><span class="chip">Figma</span><span class="chip">Adobe XD</span></div></div>
         <div class="block"><h3><span data-l="fr">Distinctions</span><span data-l="en">Awards</span></h3>
           <ul class="awards">
             <li><b>2025</b><span><span data-l="fr">Programme Huawei Seeds for the Future, Chine</span><span data-l="en">Huawei Seeds for the Future programme, China</span></span></li>
@@ -595,12 +636,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="field"><label for="bMsg"><span data-l="fr">Quelques mots sur le projet</span><span data-l="en">A few words about the project</span></label><textarea id="bMsg" rows="3"></textarea></div>
         <div class="field"><span class="lbl"><span data-l="fr">Votre message prêt à envoyer</span><span data-l="en">Your ready-to-send message</span></span>
           <div class="out" id="out" aria-live="polite"></div>
-          <div class="out-actions"><button type="submit" class="btn primary"><span data-l="fr">Copier le message</span><span data-l="en">Copy message</span></button><a class="btn ghost" id="sendMail" href="mailto:4rimalg@gmail.com"><span data-l="fr">Envoyer par e-mail</span><span data-l="en">Send by e-mail</span></a><span class="toast" id="toast"></span></div></div>
+          <div class="out-actions"><button type="submit" class="btn primary"><span data-l="fr">Copier le message</span><span data-l="en">Copy message</span></button><a class="btn ghost" id="sendMail" href="mailto:sdgrahima@gmail.com"><span data-l="fr">Envoyer par e-mail</span><span data-l="en">Send by e-mail</span></a><span class="toast" id="toast"></span></div></div>
       </form>
       <div class="coords">
-        <div class="coord"><span>e-mail</span><span class="copyable"><a href="mailto:4rimalg@gmail.com" id="mailLink">4rimalg@gmail.com</a><button type="button" data-copy="4rimalg@gmail.com"><span data-l="fr">copier</span><span data-l="en">copy</span></button></span></div>
+        <div class="coord"><span>e-mail</span><span class="copyable"><a href="mailto:sdgrahima@gmail.com" id="mailLink">sdgrahima@gmail.com</a><button type="button" data-copy="sdgrahima@gmail.com"><span data-l="fr">copier</span><span data-l="en">copy</span></button></span></div>
         <div class="coord"><span>WhatsApp</span><a href="https://wa.me/qr/7Q3KUWS25YGXN1" target="_blank" rel="noopener"><span data-l="fr">Écrire sur WhatsApp ↗</span><span data-l="en">Message on WhatsApp ↗</span></a></div>
         <div class="coord"><span><span data-l="fr">téléphone</span><span data-l="en">phone</span></span><span class="copyable"><span>+226 61 27 11 87 · +226 77 95 20 24</span></span></div>
+        <div class="coord"><span>GitHub</span><a href="https://github.com/Nellehmdlll" target="_blank" rel="noopener">Nellehmdlll ↗</a></div>
         <div class="coord"><span>LinkedIn</span><a href="https://www.linkedin.com/in/rahimah-%E2%9C%A8-sawadogo-82b938204/" target="_blank" rel="noopener">Rahimah Sawadogo ↗</a></div>
         <div class="coord"><span>Medium</span><a href="https://medium.com/@sdgrahima" target="_blank" rel="noopener">@sdgrahima ↗</a></div>
         <div class="coord"><span><span data-l="fr">basée à</span><span data-l="en">based in</span></span><span>Ouagadougou, Burkina Faso · <span data-l="fr">missions à distance possibles</span><span data-l="en">remote work welcome</span></span></div>
@@ -711,7 +753,7 @@ function updateOut(){
  document.getElementById('out').textContent=lang==='fr'
   ?`Bonjour Rahimata,\n\nJe vous contacte pour un projet : ${n}.\nDélai souhaité : ${t}.\n${msg?'\n'+msg+'\n':''}\nPouvons-nous en discuter ?\n\n${name||'[Votre nom]'}`
   :`Hello Rahimata,\n\nI'm reaching out about a project: ${n}.\nTimeline: ${t}.\n${msg?'\n'+msg+'\n':''}\nCould we discuss it?\n\n${name||'[Your name]'}`;
- document.getElementById('sendMail').href='mailto:4rimalg@gmail.com?subject='+encodeURIComponent(T('Projet : ','Project: ')+n)+'&body='+encodeURIComponent(document.getElementById('out').textContent);
+ document.getElementById('sendMail').href='mailto:sdgrahima@gmail.com?subject='+encodeURIComponent(T('Projet : ','Project: ')+n)+'&body='+encodeURIComponent(document.getElementById('out').textContent);
 }
 const brief=document.getElementById('brief');
 brief.addEventListener('change',e=>{if(e.target.name==='need'||e.target.name==='time'){sel[e.target.name]=e.target.value;updateOut()}});
@@ -779,11 +821,12 @@ const KB=[
  {k:['techno','stack','langage','django','angular','python','framework','tech','language'],fr:'Technologies principales : Python, Django, TypeScript, Angular, PostgreSQL, MySQL, Git et Google Cloud ; côté IA : Colab, Jupyter, RAG, LLM et NLP.',en:'Main stack: Python, Django, TypeScript, Angular, PostgreSQL, MySQL, Git and Google Cloud; for AI: Colab, Jupyter, RAG, LLM and NLP.'},
  {k:['hébergement','hebergement','domaine','maintenance','hosting','domain','support'],fr:'Oui, Rahimata peut s\'occuper de la mise en ligne : hébergement, nom de domaine, formation de vos équipes et maintenance après livraison.',en:'Yes, Rahimata can handle the launch: hosting, domain name, team training and maintenance after delivery.'},
  {k:['distance','remote','étranger','international','anglais','english','pays','country'],fr:'Elle travaille depuis Ouagadougou avec des clients au Burkina Faso et à l\'international, à distance, en français et en anglais.',en:'She works from Ouagadougou with clients in Burkina Faso and abroad, remotely, in French and English.'},
- {k:['contact','joindre','email','mail','whatsapp','appeler','reach','call','devis','quote'],fr:'Vous pouvez écrire à 4rimalg@gmail.com, la contacter sur WhatsApp ou LinkedIn, ou préparer votre demande sur la <a href="#contact" data-go="contact">page Contact</a>.',en:'You can e-mail 4rimalg@gmail.com, reach her on WhatsApp or LinkedIn, or prepare your request on the <a href="#contact" data-go="contact">Contact page</a>.'},
+ {k:['contact','joindre','email','mail','whatsapp','appeler','reach','call','devis','quote'],fr:'Vous pouvez écrire à sdgrahima@gmail.com, la contacter sur WhatsApp ou LinkedIn, ou préparer votre demande sur la <a href="#contact" data-go="contact">page Contact</a>.',en:'You can e-mail sdgrahima@gmail.com, reach her on WhatsApp or LinkedIn, or prepare your request on the <a href="#contact" data-go="contact">Contact page</a>.'},
  {k:['medium','article','blog','écrit','ecrit','ecris','rédige','write','writing','articles'],fr:'Oui, Rahimata publie de temps en temps des articles sur Medium sur l\'IA et la tech vues depuis le contexte africain. <a href="https://medium.com/@sdgrahima" target="_blank" rel="noopener">Lire ses articles</a>.',en:'Yes, Rahimata occasionally publishes Medium articles on AI and tech from an African perspective. <a href="https://medium.com/@sdgrahima" target="_blank" rel="noopener">Read her articles</a>.'},
  {k:['design','ui','ux','figma','maquette','mockup','interface','graphique','visuel'],fr:'Rahimata conçoit aussi des interfaces : maquettes et prototypes sous Figma ou Adobe XD, dashboards et visuels. <a href="#projets" data-go="projets">Voir la galerie</a>.',en:'Rahimata also designs interfaces: Figma or Adobe XD mock-ups and prototypes, dashboards and visuals. <a href="#projets" data-go="projets">See the gallery</a>.'},
  {k:['avis','témoignage','temoignage','référence','reference','recommandation','review','testimonial'],fr:'La fondatrice de María Roots Trading (Espagne) et des managers de Forever Living Products, Smart Touch Group et Sira Labs saluent son approche innovante et son état d\'esprit. <a href="#accueil" data-go="accueil">Lire les témoignages</a>.',en:'The founder of María Roots Trading (Spain) and managers from Forever Living Products, Smart Touch Group and Sira Labs praise her innovative approach and mindset. <a href="#accueil" data-go="accueil">Read testimonials</a>.'},
  {k:['formation','former','formatrice','sensibilisation','atelier','conférence','conference','webinaire','webinar','intervention','training','trainer','workshop','talk','speaker'],fr:'Rahimata anime des formations et sensibilisations : IA et prompt engineering, Python (30 jours avec BurkinaNLP), protection des données personnelles pour les Forces de défense et de sécurité et des universités, sécurité numérique pour environ 200 élèves avec Orange Burkina… <a href="#formations" data-go="formations">Voir ses interventions</a>.',en:'Rahimata runs training and awareness sessions: AI and prompt engineering, Python (30 days with BurkinaNLP), personal data protection for defence and security forces and universities, digital safety for around 200 pupils with Orange Burkina… <a href="#formations" data-go="formations">See her talks</a>.'},
+ {k:['github','code','dépôt','depot','repo','repository','nutrition','plagiat','plagiarism','citadel'],fr:'Ses projets IA : un assistant nutritionnel RAG (<a href="https://github.com/Nellehmdlll/nutrition-kb" target="_blank" rel="noopener">nutrition-kb</a>), un projet de détection de plagiat avec CITADEL (<a href="https://github.com/Nellehmdlll/plagiat_detection" target="_blank" rel="noopener">plagiat_detection</a>) et un chatbot RAG pour Bamba Academy. Son GitHub : <a href="https://github.com/Nellehmdlll" target="_blank" rel="noopener">Nellehmdlll</a>.',en:'Her AI projects: a RAG nutrition assistant (<a href="https://github.com/Nellehmdlll/nutrition-kb" target="_blank" rel="noopener">nutrition-kb</a>), a plagiarism detection project with CITADEL (<a href="https://github.com/Nellehmdlll/plagiat_detection" target="_blank" rel="noopener">plagiat_detection</a>) and a RAG chatbot for Bamba Academy. Her GitHub: <a href="https://github.com/Nellehmdlll" target="_blank" rel="noopener">Nellehmdlll</a>.'},
  {k:['merci','thanks','thank'],fr:'Avec plaisir ! N\'hésitez pas si vous avez d\'autres questions.',en:'You\'re welcome! Feel free to ask anything else.'}
 ];
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
